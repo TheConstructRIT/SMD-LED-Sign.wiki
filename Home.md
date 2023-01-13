@@ -6,7 +6,7 @@ Welcome to the SMD-LED-Sign wiki!
 
 [Instructions for Assembly](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/Instructions-for-Assembly)
 
-[User Manual]((https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/User-Manual)
+[User Manual](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/User-Manual)
 
 ## Background
 
