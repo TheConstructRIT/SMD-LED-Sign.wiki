@@ -1,4 +1,4 @@
-#Detailed Description 
+# Detailed Description 
 
 Like most systems, this project's electronics can be divided into two main sections; inputs and outputs, with the microcontroller in between the two, linking them together. 
 
