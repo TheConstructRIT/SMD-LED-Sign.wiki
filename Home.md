@@ -1,6 +1,6 @@
 Welcome to the SMD-LED-Sign wiki!
 
-## Table of Contents (Alphabetical Order):
+## Table of Contents
 
 [Detailed Description](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/Detailed-Description)
 
