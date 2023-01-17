@@ -3,6 +3,8 @@
 <details>
 <summary>Version 1.2</summary>
 
+## Version 1.2
+
 Version 1.2 is the current in-development version of the SMD LED Sign.
 
 </details>
