@@ -8,7 +8,7 @@ Welcome to the SMD-LED-Sign wiki!
 
 [User Manual](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/User-Manual)
 
-[Version History](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/Version-History
+[Version History](https://github.com/TheConstructRIT/SMD-LED-Sign/wiki/Version-History)
 
 ## Background
 
